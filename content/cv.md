@@ -14,7 +14,7 @@ timeline:
     kind: "teaching"
     title: "Professor of Practice in Computer Science"
     org: "[Université TÉLUQ](https://www.teluq.ca/communaute/corps-professoral/cjauvin), Montreal (remote)"
-    text: "I design and teach online courses in AI, software engineering and agentic coding: [INF 1901](https://cjauvin.github.io/inf1901-teluq-v2/) (introduction to AI), [INF 1410](https://cjauvin.github.io/inf1410-teluq/) (software engineering for the age of agentic AI), and a [new course on building LLM agents](https://cjauvin.github.io/cours-agentique-teluq/), in progress. See [Courses](/courses/)."
+    text: "I design and teach online courses in AI, software engineering and agentic coding: [INF 1901](https://cjauvin.github.io/inf1901-teluq-v2/) (introduction to AI), [INF 1410](https://cjauvin.github.io/inf1410-teluq/) (software engineering for the age of agentic AI), my own version of the project course [INF 1430](https://cjauvin.github.io/inf1430-teluq/), and a [new course on building LLM agents](https://cjauvin.github.io/cours-agentique-teluq/), in progress. See [Courses](/courses/)."
   - years: "2024"
     kind: "work"
     title: "MLOps Team Lead"
