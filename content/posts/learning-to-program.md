@@ -1,10 +1,10 @@
 ---
-title: "Programming as a Way of Understanding"
+title: "Learning to program is less useful as a way to build things, but it's still very powerful to understand how they work"
+aliases:
+  - /posts/programming-as-a-way-of-understanding/
 date: 2026-12-12T12:21:29-05:00
 draft: false
 ---
-
-## Or: Learning to program is less useful as a way to build things, but it's still very powerful to understand how they work
 
 The advent of modern AI brought the pervasive idea that programming,
 as a skill, is not really useful anymore. Before LLMs, you would need
