@@ -1,5 +1,5 @@
 ---
-title: "Learning to program is less useful as a way to build things, but it's still very powerful to understand how they work"
+title: "Learning to program is less useful to build things, but it's still very powerful as a way to understand how they work"
 aliases:
   - /posts/programming-as-a-way-of-understanding/
 date: 2026-12-12T12:21:29-05:00
