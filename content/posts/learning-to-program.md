@@ -6,6 +6,8 @@ date: 2026-12-12T12:21:29-05:00
 draft: false
 ---
 
+_This article has been posted to my [Substack](https://cjauvin.substack.com/p/learning-to-program-is-less-useful) also._
+
 The advent of modern AI brought the pervasive idea that programming,
 as a skill, is not really useful anymore. Before LLMs, you would need
 to spend many months, or years, mastering the intricacies of
