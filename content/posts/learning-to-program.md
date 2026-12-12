@@ -49,6 +49,9 @@ for _ in range(30):
     word = random.choice(next_words[word] or words)
 ```
 
+But for this, of course, you need to know how to read and understand
+the program!
+
 So I think that it should be clear that studying programming has not
 become a waste of time because it's an "obsolete craft": it is still a
 very valid and powerful tool for exploration and understanding of
