@@ -4,6 +4,8 @@ date: 2026-12-14T18:31:47-05:00
 draft: false
 ---
 
+_This article has been posted to my [Substack](https://cjauvin.substack.com/p/the-attention-economy-was-already) also._
+
 For a long time, work has been defined as the social protocol of
 having something that is needed done by someone who can do it
 (because they are competent, or for some other reason), possibly in
