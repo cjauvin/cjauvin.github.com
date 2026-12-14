@@ -1,5 +1,5 @@
 ---
-title: "The attention economy was already started but now AI will complete it, as work itself will become the voluntarily conscious part of automation"
+title: "The transition to the attention economy had already begun, but AI will complete it, as work itself becomes the voluntarily conscious part of automation"
 date: 2026-12-14T18:31:47-05:00
 draft: false
 ---
