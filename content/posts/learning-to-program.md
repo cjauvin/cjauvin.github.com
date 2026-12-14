@@ -28,7 +28,7 @@ So in this sense, as a professor of Computer Science, I would like to
 propose a clarification of the role of learning to program: we should
 be clear with students that they are probably not going to build
 programs by writing them anymore, as we used to do, only 3 years ago.
-But programming, as a cognitive tool, has gone nowhere. Suppose for
+But programming, as a cognitive tool, has not gone anywhere. Suppose for
 instance that you'd like to better understand the notion of a
 "language model", that is at the heart of the LLM technology. You
 could read about it in a textbook, but you could also study a toy
