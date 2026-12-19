@@ -4,6 +4,8 @@ date: 2026-12-19T12:40:39-05:00
 draft: false
 ---
 
+_This article has been posted to my [Substack](https://cjauvin.substack.com/p/programming-will-become-more-like) also._
+
 Many developers these days lament the fact that their craft has become
 essentially worthless, overnight, with the advent of AI.
 
