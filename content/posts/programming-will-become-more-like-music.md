@@ -28,7 +28,8 @@ NES version of Zelda to a C=64.
 
 This is the kind of project that I really like and admire, and I
 myself went through a great deal of pain to figure out how to code
-[Tetris in C=64 assembler](https://github.com/cjauvin/tetris-464):
+[Tetris in C=64 assembler](https://github.com/cjauvin/tetris-464),
+many years ago, just for fun:
 
 ![Screenshot of my Tetris for the C=64](/images/tetris-c64.png)
 
@@ -39,8 +40,8 @@ performance), will rise in popularity, and that it will essentially be
 able to survive through that medium.
 
 In a similar fashion, my colleague [Daniel Lemire](https://lemire.me)
-has been opening up, publicly, about his way of working on his open
-source projects, under the pressure of a constant flood of
+has been opening up, publicly, about his way of working daily on his
+open source projects, under the pressure of a constant flood of
 AI-generated pull requests:
 
 {{< youtube P6P7arJgflM >}}

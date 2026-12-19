@@ -152,3 +152,7 @@
   .tl-body { padding-left: 0; }
 }
 </style>
+<style>
+/* Space below embedded YouTube videos */
+.post-content div:has(> iframe[src*="youtube.com/embed"]) { margin-bottom: calc(var(--content-gap) * 1.5); }
+</style>
