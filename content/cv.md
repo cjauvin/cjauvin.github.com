@@ -5,11 +5,6 @@ hidemeta: true
 showToc: false
 comments: false
 timeline:
-  - years: "2026"
-    kind: "venture"
-    title: "Co-founder"
-    org: "[MyHarness](https://myharness.xyz), with [Daniel Lemire](https://lemire.me/blog/)"
-    text: "An AI engineering studio that connects language models to the systems companies already run: MCP servers, skills and custom agents that act on real data, inside the client's own infrastructure."
   - years: "2025–now"
     kind: "teaching"
     title: "Professor of Practice in Computer Science"
