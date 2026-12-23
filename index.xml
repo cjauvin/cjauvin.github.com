@@ -339,7 +339,14 @@ Most of them are grammar-focused phrases rather than single words, taken from
 daily life or, very often, straight from the videos of
 &lt;a href="https://www.youtube.com/@PersianLearning"&gt;Persian Learning&lt;/a&gt;, Majid&amp;rsquo;s YouTube
 channel. I wrote up the whole workflow, screenshots and ChatGPT included, in
-&lt;a href="https://cjauvin.github.io/posts/learning-persian/"&gt;Learning Persian with Anki, ChatGPT and YouTube&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Projects</title><link>https://cjauvin.github.io/projects/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://cjauvin.github.io/projects/</guid><description>&lt;p&gt;Small things I built for the pleasure of it, mostly browser toys. They are all open source.&lt;/p&gt;
+&lt;a href="https://cjauvin.github.io/posts/learning-persian/"&gt;Learning Persian with Anki, ChatGPT and YouTube&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Notebooks</title><link>https://cjauvin.github.io/notebooks/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://cjauvin.github.io/notebooks/</guid><description>&lt;p&gt;I often write notebooks to study a subject that intrigues me. I start from
+almost nothing and build the idea step by step in Python, with figures along
+the way, until I can see how the thing actually works.&lt;/p&gt;
+&lt;p&gt;I think that programming, even now that AI can write most of our code, is
+still one of the best ways to really understand something, and a notebook is
+an ideal environment for it: explanation, code and results sit side by side,
+and every claim can be checked by running it. I wrote more about this in
+&lt;a href="https://cjauvin.github.io/posts/learning-to-program/"&gt;Learning to program is less useful to build things, but it&amp;rsquo;s still a very powerful way to understand how they work&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Projects</title><link>https://cjauvin.github.io/projects/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://cjauvin.github.io/projects/</guid><description>&lt;p&gt;Small things I built for the pleasure of it, mostly browser toys. They are all open source.&lt;/p&gt;
 &lt;div class="projects-grid"&gt;
 &lt;article class="project-card"&gt;
 &lt;a class="project-thumb" href="https://cjauvin.github.io/pixel-cabinet/" target="_blank" rel="noopener"&gt;
