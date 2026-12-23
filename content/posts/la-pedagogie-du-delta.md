@@ -4,6 +4,8 @@ date: 2026-12-23T11:55:10-05:00
 draft: false
 ---
 
+_Cet article a aussi été publié sur mon [Substack](https://cjauvin.substack.com/p/la-pedagogie-du-delta-une-proposition)._
+
 _Pour savoir ce qu'un étudiant a appris, il faut d'abord savoir ce qu'il savait._
 
 Dans le cadre des premiers mois de mon nouveau cours de génie logiciel (INF
