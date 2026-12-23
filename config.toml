@@ -52,6 +52,11 @@ block = true
     url = "/learning/"
     weight = 20
   [[menu.main]]
+    identifier = "notebooks"
+    name = "Notebooks"
+    url = "/notebooks/"
+    weight = 25
+  [[menu.main]]
     identifier = "cv"
     name = "CV"
     url = "/cv/"
